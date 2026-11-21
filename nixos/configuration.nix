@@ -457,8 +457,8 @@
       # eas-cli from nixpkgs is outdated, so installing it through npm
       # eas-cli # For building native mobile apps in Expo Cloud, getting prod-like dev experience
 
-      # positron-bin # Alternative to rStudio which fails to build every other Thursday
-      # R
+      positron-bin # Alternative to rStudio which fails to build every other Thursday
+      R
 
       # All needed for tree-sitter-cli, so hopefully Neovim works fine
       cargo
@@ -542,7 +542,7 @@
           cec (tap-hold 300 300 esc (layer-switch normal))
           ncec (tap-hold 300 300 esc (layer-switch default))
           stab (tap-hold 200 200 tab lctl)
-          wing (tap-hold 300 300 (layer-switch normal) (layer-switch writer))
+          wing (tap-hold 300 300 (layer-switch writer) (layer-switch normal))
           nwing (layer-switch default)
         )
 
