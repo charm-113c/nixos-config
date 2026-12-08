@@ -10,15 +10,15 @@
       };
 
       animation = [
-          "fade, 1, 8, linear"
+        "fade, 1, 8, linear"
       ];
 
       background = {
-          path = "~/.dotfiles/home/hypr/Wallpapers/9.jpg";
-# "~/.dotfiles/home/hypr/Wallpapers/bioluminescence-5120x2880-15292.jpg";
-          blur_passes = 0;
-          blur_size = 4;
-        };
+        path = "~/.dotfiles/home/hypr/Wallpapers/9.jpg";
+        # "~/.dotfiles/home/hypr/Wallpapers/bioluminescence-5120x2880-15292.jpg";
+        blur_passes = 0;
+        blur_size = 4;
+      };
 
       label = [
         {
@@ -32,18 +32,19 @@
           font_size = 40;
           shadow_passes = 4;
           shadow_color = "rgba(0, 0, 0, 0.5)";
-          }
+        }
 
         {
           # Message module
-          text = "ご機嫌よう、ハーモニー。";
+          # text = "ご機嫌よう、ハーモニー。";
+          text = "Into the wall of fire.";
           color = "rgba(255, 255, 255, 0.7)";
           halign = "center";
           valign = "center";
           position = "-10, -275";
           shadow_passes = 2;
           shadow_color = "rgba(0, 0, 0, 0.5)";
-          }
+        }
       ];
 
       # Decorative shape around texts
