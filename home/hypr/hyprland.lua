@@ -15,6 +15,8 @@ end)
 -- Toggle disabled on and off as wanted
 hl.monitor({ output = "eDP-1", mode = "1920x1080", position = "0x0", scale = 1, disabled = false })
 hl.monitor({ output = "HDMI-A-1", mode = "1920x1080", position = "1920x0", scale = 1 })
+-- Any unspecified monitor will be placed to the right of the others
+hl.monitor({ output = "", mode = "preferred", position = "auto", scale = 1 })
 
 hl.workspace_rule({ workspace = "1", monitor = "eDP-1", persistent = true })
 hl.workspace_rule({ workspace = "2", monitor = "eDP-1", persistent = true })
@@ -98,7 +100,7 @@ hl.config({
 
 hl.bind("SUPER + W", hl.dsp.exec_cmd("vivaldi"))
 hl.bind("SUPER + F", hl.dsp.exec_cmd("thunar"))
-hl.bind("SUPER + Q", hl.dsp.exec_cmd("kitty --title 'TF Euler - \"Sine Pari\"'"))
+hl.bind("SUPER + Q", hl.dsp.exec_cmd("kitty")) --title 'TF Euler - \"Sine Pari\"'"))
 hl.bind("SUPER + P", hl.dsp.exec_cmd("focuswriter"))
 hl.bind("SUPER + A", hl.dsp.exec_cmd('rofi -show combi -combi-modes "window,drun" -modes'))
 
