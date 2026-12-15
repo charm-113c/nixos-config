@@ -410,7 +410,7 @@
       focuswriter
       discord
       # thunderbird
-      # libreoffice
+      libreoffice
       obsidian
       # anki
       # osu-lazer
