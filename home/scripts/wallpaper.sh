@@ -3,7 +3,7 @@
 
 prefix="$HOME/.dotfiles/home/hypr/Wallpapers"
 # Declare all wanted wallpapers here
-wallpapers=("${prefix}/9.jpg" "${prefix}/919760.jpg" "${prefix}/1072995.jpg" "${prefix}/1155716.png" "${prefix}/127659704_p0.png" "${prefix}/139791523_p0.jpg" "${prefix}/Space Travel.jpg" "${prefix}/Vanguard.jpg")
+wallpapers=("${prefix}/919760.jpg" "${prefix}/1396456.png" "${prefix}/64843333_p0.png" "${prefix}/127659704_p0.png" "${prefix}/139791523_p0.jpg" "${prefix}/Space Travel.jpg" "${prefix}/Vanguard.jpg")
 
 # Roll the die
 i=$((RANDOM % ${#wallpapers[@]}))

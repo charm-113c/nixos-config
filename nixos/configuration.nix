@@ -410,7 +410,7 @@
       focuswriter
       discord
       # thunderbird
-      libreoffice
+      # libreoffice
       obsidian
       # anki
       # osu-lazer
@@ -430,6 +430,7 @@
       feishin
       foliate # To read books
       atac # For API dev, like Postman but FOSS
+      postman # FOSS or not is irrelevant. I'll use all I need to get what I want.
 
       # English word list
       # hunspell
@@ -457,8 +458,8 @@
       # eas-cli from nixpkgs is outdated, so installing it through npm
       # eas-cli # For building native mobile apps in Expo Cloud, getting prod-like dev experience
 
-      positron-bin # Alternative to rStudio which fails to build every other Thursday
-      R
+      # positron-bin # Alternative to rStudio which fails to build every other Thursday
+      # R
 
       # All needed for tree-sitter-cli, so hopefully Neovim works fine
       cargo
